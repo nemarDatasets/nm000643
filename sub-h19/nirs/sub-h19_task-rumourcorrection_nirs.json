@@ -1,0 +1,10 @@
+{
+  "TaskName": "rumourcorrection",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 46,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 264.634,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}
