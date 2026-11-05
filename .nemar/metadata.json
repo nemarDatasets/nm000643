@@ -1,9 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public fNIRS data release, covering 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Oxygenated and deoxygenated hemoglobin concentration changes in the cerebral cortex were recorded to study how source-authority cues about AI capability shape neural persuasion. This NEMAR record is a derived copy and is not the primary publication of the data; users should obtain and cite the original release (doi:10.57760/sciencedb.42071) and the associated paper (doi:10.1080/00140139.2026.2734930).",
+  "methods_description": "Data were recorded with a NIRSport2 fNIRS system (NIRx; distributed by Nanjing Jianchuang Technology Co., Ltd., China) at wavelengths of 760 and 850 nm, as continuous-wave raw intensity. This copy was converted from the original Science Data Bank release to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling, and 922 events were recorded across runs.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Ziyan Deng": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "persuasion"
+    },
+    {
+      "term": "source authority"
+    },
+    {
+      "term": "artificial intelligence"
+    },
+    {
+      "term": "rumour correction"
+    },
+    {
+      "term": "human-robot interaction"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.42071",
@@ -26,45 +56,30 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS experimental data",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "38.86 MB (73 files)"
+    "389 MB (796 files)"
   ],
   "formats": [
+    ".hdr",
     ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".zip"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Data were acquired with a NIRSport2 system (NIRx) at 760 and 850 nm. The files contain raw continuous-wave (CW) intensity, from which oxygenated and deoxygenated hemoglobin changes in the cerebral cortex can be derived. This is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release, with about 5.3 hours of recordings in total.",
-  "methods_description": "Recordings were acquired with a NIRSport2 (NIRx) continuous-wave fNIRS system at wavelengths of 760 and 850 nm, measuring HbO and HbR concentration changes in the cerebral cortex. Raw CW intensity SNIRF files were copied unchanged to BIDS-NIRS, with optode positions kept as stored in the source files and events written to events.tsv per run.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "persuasion"
-    },
-    {
-      "term": "source authority"
-    },
-    {
-      "term": "human-robot interaction"
-    },
-    {
-      "term": "rumour correction"
-    }
-  ],
-  "source_hash": "4da2324a917c8f6bcdb47fcbf98137118bb6154130c6293a7c9cb36fdd4a12ac"
+  "source_hash": "994acdf6c8ff7441d2c51dcdeeb19050f2e6782572a5dbbd1634bf428a18c532"
 }
