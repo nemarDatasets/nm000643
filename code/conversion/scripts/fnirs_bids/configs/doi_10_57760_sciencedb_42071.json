@@ -1,0 +1,4 @@
+{
+ "task": "rumourcorrection",
+ "not_converted_note": "Task label from the associated paper: evaluation of food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Event codes are integers as stored by the NIRx export; their meaning is not defined in the release."
+}

@@ -1,0 +1,1950 @@
+{
+ "id": "doi_10_57760_sciencedb_42071",
+ "n_files": 72,
+ "checked": 72,
+ "files": [
+  {
+   "file": "sub-h1/nirs/sub-h1_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2902,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.045044605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h10/nirs/sub-h10_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 1880,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.048619415
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h11/nirs/sub-h11_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2984,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11932039
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h12/nirs/sub-h12_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2680,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.031018425
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h13/nirs/sub-h13_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2254,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.039462815
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h14/nirs/sub-h14_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2390,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04121899
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h15/nirs/sub-h15_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2742,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009359705
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h16/nirs/sub-h16_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2708,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07671692
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h17/nirs/sub-h17_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2648,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03167707
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h18/nirs/sub-h18_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2676,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.097309755
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h19/nirs/sub-h19_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2692,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.217421105
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h2/nirs/sub-h2_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 3453,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.084046605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h20/nirs/sub-h20_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2585,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04247788
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h21/nirs/sub-h21_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2576,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14445041
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h22/nirs/sub-h22_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2708,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.034740599999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h23/nirs/sub-h23_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2557,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21134894999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h24/nirs/sub-h24_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2562,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07379333
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h3/nirs/sub-h3_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2912,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18036649999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h4/nirs/sub-h4_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 3007,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04331226
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h5/nirs/sub-h5_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 3001,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033016859999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h6/nirs/sub-h6_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2724,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.225461915
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h7/nirs/sub-h7_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2406,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08719838499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h8/nirs/sub-h8_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2568,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.062889625
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-h9/nirs/sub-h9_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2735,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05680776
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l1/nirs/sub-l1_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 3095,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009832734999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l10/nirs/sub-l10_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2925,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07604079999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l11/nirs/sub-l11_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2939,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16138586
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l12/nirs/sub-l12_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2696,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005954645
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l13/nirs/sub-l13_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2562,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.132478605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l14/nirs/sub-l14_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2395,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.157707405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l15/nirs/sub-l15_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2784,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11988559000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l16/nirs/sub-l16_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2405,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08697023
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l17/nirs/sub-l17_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2627,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021971789999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l18/nirs/sub-l18_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2615,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.035873669999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l19/nirs/sub-l19_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2577,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14824574000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l2/nirs/sub-l2_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 3427,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05347565
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l20/nirs/sub-l20_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2566,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02686628
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l21/nirs/sub-l21_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2344,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.045215624999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l22/nirs/sub-l22_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2422,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.126317465
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l23/nirs/sub-l23_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2581,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024999550000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l24/nirs/sub-l24_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2401,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.103101305
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l3/nirs/sub-l3_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 3718,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16101543499999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l4/nirs/sub-l4_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 3068,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04682311
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l5/nirs/sub-l5_task-rumourcorrection_nirs.snirf",
+   "warnings": [],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.17252604166667,
+   "n_times": 3244,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02733551
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l6/nirs/sub-l6_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2955,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03824593
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l7/nirs/sub-l7_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2996,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0074835200000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l8/nirs/sub-l8_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2910,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021688844999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-l9/nirs/sub-l9_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 3003,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017647905
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m1/nirs/sub-m1_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 3010,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.045251285
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m10/nirs/sub-m10_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2566,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0395008
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m11/nirs/sub-m11_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2585,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.080019545
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m12/nirs/sub-m12_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2611,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07430640499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m13/nirs/sub-m13_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2400,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.172886765
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m14/nirs/sub-m14_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2789,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.043771345
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m15/nirs/sub-m15_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2795,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09419803500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m16/nirs/sub-m16_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2614,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.038243305000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m17/nirs/sub-m17_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2395,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.124772135
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m18/nirs/sub-m18_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2627,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17698049500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m19/nirs/sub-m19_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2794,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.169405115
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m2/nirs/sub-m2_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.17252604166667,
+   "n_times": 2033,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08804097999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m20/nirs/sub-m20_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2605,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14085007
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m21/nirs/sub-m21_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2556,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06372736000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m22/nirs/sub-m22_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2574,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.077789035
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m23/nirs/sub-m23_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2743,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.071644065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m24/nirs/sub-m24_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2577,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01135265
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m3/nirs/sub-m3_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2783,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025681895
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m4/nirs/sub-m4_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2586,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02865708
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m5/nirs/sub-m5_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2274,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00781799
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m6/nirs/sub-m6_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2866,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.096158195
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m7/nirs/sub-m7_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 2 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666664,
+   "n_times": 2628,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033588145
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m8/nirs/sub-m8_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666666,
+   "n_times": 2617,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05238629
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-m9/nirs/sub-m9_task-rumourcorrection_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 46,
+   "types": {
+    "fnirs_cw_amplitude": 46
+   },
+   "n_fnirs": 46,
+   "sfreq": 10.172526041666668,
+   "n_times": 2580,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017003900000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 3312
+ },
+ "sfreqs": [
+  10.172526041666664,
+  10.172526041666666,
+  10.172526041666668,
+  10.17252604166667
+ ],
+ "annotations_total": 922,
+ "verdict": "LOAD_OK",
+ "seconds": 34.4
+}

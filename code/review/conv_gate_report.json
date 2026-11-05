@@ -1,0 +1,45 @@
+{
+ "id": "doi_10_57760_sciencedb_42071",
+ "cid": "doi:10.57760/sciencedb.42071",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2090,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1440,
+   "warning:JSON_KEY_RECOMMENDED": 649,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 72,
+  "ok": 72,
+  "data_exact": 72,
+  "n_times_ok": 72,
+  "time_equal": 72,
+  "mne_ok": 72
+ },
+ "events": {
+  "expected": 922,
+  "tsv": 922,
+  "src_stim_rows": 922,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 438,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 438,
+ "bytes": 41014769,
+ "subjects": 72,
+ "hours": 5.303,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

@@ -1,0 +1,18 @@
+{
+ "id": "doi_10_57760_sciencedb_42071",
+ "cid": "doi:10.57760/sciencedb.42071",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "5.3",
+ "participants": "72",
+ "format": "nirs; nirx; snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-SA-4.0",
+ "size_gb": "0.37",
+ "n_files": "865",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/doi/10.57760_sciencedb.42071",
+ "title": "fNIRS experimental data"
+}

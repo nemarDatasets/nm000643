@@ -1,0 +1,3 @@
+REVIEW FIX resolved and re-gated (coordinator, 2026-11-04T23:51:31Z)
+review: R6/reviews/doi_10_57760_sciencedb_42071.md
+re-verified on 8f018278cb: task rumourcorrection; GATE_OK

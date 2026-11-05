@@ -1,4 +1,4 @@
-# fNIRS experimental data
+# fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -50,3 +50,10 @@ This dataset was collected using NIRSport2 near-infrared spectroscopy brain func
 
 - 922 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/doi_10.57760_sciencedb.42071/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1080/00140139.2026.2734930
