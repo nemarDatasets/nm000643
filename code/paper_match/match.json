@@ -1,0 +1,157 @@
+{
+ "nm": "nm000643",
+ "written_utc": "2026-11-08T17:01:48Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000643",
+  "branch": "main",
+  "sha": "13e84b255403c2b3eb4dc80bd3f44296d1996fe7",
+  "commit_date": "2026-11-05T18:38:17+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:49:02Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.57760/sciencedb.42071",
+  "title": "fNIRS experimental data; fNIRS实验数据",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071",
+  "indexed_text": "text/nm000643__9.txt",
+  "kind": "repository-record",
+  "first_author": "Ziyan Deng",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+  "plain_text": "text/nm000643.txt",
+  "meta": "text/nm000643.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Science Data Bank record 'fNIRS experimental data' (this release)",
+    "deposit": "ReferencesAndLinks doi:10.57760/sciencedb.42071 and doi:10.1080/00140139.2026.2734930",
+    "quote": "each participant independently creates a folder to store all their data files",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated in the record",
+    "deposit": "72 sub-* folders, 72 snirf"
+   },
+   {
+    "what": "task",
+    "paper": "task-state recordings, task not named",
+    "deposit": "TaskName rumourcorrection",
+    "quote": "recorded the concentration changes of oxygenated hemoglobin (HbO) and deoxygenated hemoglobin (HbR) in the cerebral cortex of participants during the task state",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRSport2, 760/850 nm, 7.8125 Hz",
+    "deposit": "Manufacturer NIRx Medizintechnik GmbH, 8 src, 8 det, 23 pairs, 760/850 nm, 10.1725 Hz",
+    "quote": "The device is based on a dual wavelength detection system of 760nm and 850nm, with a sampling frequency of 7.8125Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Ziyan Deng (record creator)",
+    "deposit": "Authors: Ziyan Deng; Name '(Ding et al. 2026)'"
+   },
+   {
+    "what": "dates",
+    "paper": "record 2026 (V1)",
+    "deposit": "2026"
+   }
+  ],
+  "note": "no paper text; the record gives device and acquisition only"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-h1/nirs/sub-h1_task-rumourcorrection_nirs.json (Manufacturer; 1 distinct value(s) over 72 sidecars)"
+   },
+   "paper": {
+    "value": "Nanjing Jianchuang Technology Co., Ltd.",
+    "quote": "This dataset was collected using NIRSport2 near-infrared spectroscopy brain functional imaging equipment (Nanjing Jianchuang Technology Co., Ltd., China)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "company as written in the record (probably the Chinese supplier); NIRSport2 is a NIRx model and the files' header says NIRx Medizintechnik GmbH"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport2",
+    "quote": "This dataset was collected using NIRSport2 near-infrared spectroscopy brain functional imaging equipment (Nanjing Jianchuang Technology Co., Ltd., China)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-h1/nirs/sub-h1_task-rumourcorrection_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "The device is based on a dual wavelength detection system of 760nm and 850nm, with a sampling frequency of 7.8125Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.1725,
+    "file": "sub-h1/nirs/sub-h1_task-rumourcorrection_nirs.json (SamplingFrequency; 1 distinct value(s) over 72 sidecars)"
+   },
+   "paper": {
+    "value": 7.8125,
+    "quote": "The device is based on a dual wavelength detection system of 760nm and 850nm, with a sampling frequency of 7.8125Hz",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.42071; record > description (Abstract), paragraph 4 of text/nm000643__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "record value; the deposit's files run at 10.1725 Hz"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY-SA",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

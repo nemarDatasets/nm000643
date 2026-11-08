@@ -1,3 +1,9 @@
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 13e84b255403; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.57760_sciencedb.42071.txt, LICENSE.txt (CC-BY-SA).
+  - *_nirs.json: ManufacturersModelName added to 72 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
+  - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (865 files, 367,171,950 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 8f018278cb, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

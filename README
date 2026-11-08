@@ -57,3 +57,18 @@ This dataset was collected using NIRSport2 near-infrared spectroscopy brain func
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1080/00140139.2026.2734930
+
+## Paper and verification
+
+- Repository record: Ziyan Deng (first author) (2026). fNIRS experimental data; fNIRS实验数据. https://doi.org/10.57760/sciencedb.42071
+- Association with this dataset: no-paper (data statement: Science Data Bank record 'fNIRS experimental data' (this release) / deposit ReferencesAndLinks doi:10.57760/sciencedb.42071 and doi:10.1080/0014 [...]; N: not stated in the record / deposit 72 sub-* folders, 72 snirf; task: task-state recordings, task not named / deposit TaskName rumourcorrection; device: NIRSport2, 760/850 nm, 7.8125 Hz / deposit Manufacturer NIRx Medizintechnik GmbH, 8 src, 8 det, 23 pairs, 760/850 nm, 10.1725 Hz; authors: Ziyan Deng (record creator) / deposit Authors: Ziyan Deng; Name '(Ding et al. 2026)').
+- Checked against this deposit at commit 13e84b255403 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.57760_sciencedb.42071.txt (CC-BY-SA; see sourcedata/paper/LICENSE.txt).
+- Agrees (1): device.wavelengths_nm (760, 850).
+- Filled in from the repository record (1): ManufacturersModelName = NIRSport2 in *_nirs.json (72 files) (doi:10.57760/sciencedb.42071, record > description (Abstract), paragraph 4).
+- Disagrees (2): device.make: deposit NIRx Medizintechnik GmbH, repository record Nanjing Jianchuang Technology Co., Ltd.; device.sampling_rate_hz: deposit 10.1725, repository record 7.8125. The data were kept; see Known issues.
+
+## Known issues
+
+- Paper/report check, device.make: the repository record states Nanjing Jianchuang Technology Co., Ltd. (doi:10.57760/sciencedb.42071, record > description (Abstract), paragraph 4); the deposited data show NIRx Medizintechnik GmbH (match note: company as written in the record (probably the Chinese supplier); NIRSport2 is a NIRx model and the files' header says NIRx Medizintechnik GmbH). The data were kept as released (raw data are the reference).
+- Paper/report check, device.sampling_rate_hz: the repository record states 7.8125 (doi:10.57760/sciencedb.42071, record > description (Abstract), paragraph 4); the deposited data show 10.1725 (match note: record value; the deposit's files run at 10.1725 Hz). The data were kept as released (raw data are the reference).

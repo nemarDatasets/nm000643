@@ -6,5 +6,6 @@
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 253.723,
   "RecordingType": "continuous",
-  "Manufacturer": "NIRx Medizintechnik GmbH"
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport2"
 }
