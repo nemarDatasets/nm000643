@@ -62,7 +62,7 @@ This dataset was collected using NIRSport2 near-infrared spectroscopy brain func
 
 - Repository record: Ziyan Deng (first author) (2026). fNIRS experimental data; fNIRS实验数据. https://doi.org/10.57760/sciencedb.42071
 - Association with this dataset: no-paper (data statement: Science Data Bank record 'fNIRS experimental data' (this release) / deposit ReferencesAndLinks doi:10.57760/sciencedb.42071 and doi:10.1080/0014 [...]; N: not stated in the record / deposit 72 sub-* folders, 72 snirf; task: task-state recordings, task not named / deposit TaskName rumourcorrection; device: NIRSport2, 760/850 nm, 7.8125 Hz / deposit Manufacturer NIRx Medizintechnik GmbH, 8 src, 8 det, 23 pairs, 760/850 nm, 10.1725 Hz; authors: Ziyan Deng (record creator) / deposit Authors: Ziyan Deng; Name '(Ding et al. 2026)').
-- Checked against this deposit at commit 13e84b255403 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 13e84b255403 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.57760_sciencedb.42071.txt (CC-BY-SA; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): device.wavelengths_nm (760, 850).
 - Filled in from the repository record (1): ManufacturersModelName = NIRSport2 in *_nirs.json (72 files) (doi:10.57760/sciencedb.42071, record > description (Abstract), paragraph 4).
