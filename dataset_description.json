@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)",
+  "Name": "fNIRS of persuasion by AI source-authority cues during rumour correction in healthy participants (Ding et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -15,7 +15,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "8f018278cb",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000643/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
