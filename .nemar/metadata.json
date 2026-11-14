@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public fNIRS data release, covering 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Oxygenated and deoxygenated hemoglobin concentration changes in the cerebral cortex were recorded to study how source-authority cues about AI capability shape neural persuasion. This NEMAR record is a derived copy and is not the primary publication of the data; users should obtain and cite the original release (doi:10.57760/sciencedb.42071) and the associated paper (doi:10.1080/00140139.2026.2734930).",
-  "methods_description": "Data were recorded with a NIRSport2 fNIRS system (NIRx; distributed by Nanjing Jianchuang Technology Co., Ltd., China) at wavelengths of 760 and 850 nm, as continuous-wave raw intensity. This copy was converted from the original Science Data Bank release to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling, and 922 events were recorded across runs.",
+  "title": "fNIRS of persuasion by AI source-authority cues during rumour correction in healthy participants (Ding et al. 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Data were acquired with a NIRSport2 system (760 and 850 nm). The source record describes oxygenated and deoxygenated hemoglobin changes in the cerebral cortex, but the files in this copy contain raw continuous-wave intensity (SNIRF dataType 1), not concentration changes. Note that the source record's device make and sampling rate (7.8125 Hz) differ from the files (NIRx header, 10.1725 Hz); the files were kept as released. This copy is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 system (8 sources, 8 detectors, 23 channels, wavelengths 760 and 850 nm) while participants completed a rumour-correction task. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling, with events stored per run.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,24 +14,22 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "persuasion"
-    },
-    {
-      "term": "source authority"
-    },
-    {
-      "term": "artificial intelligence"
     },
     {
       "term": "rumour correction"
     },
     {
-      "term": "human-robot interaction"
+      "term": "artificial intelligence"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "source authority"
+    },
+    {
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -81,5 +79,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "994acdf6c8ff7441d2c51dcdeeb19050f2e6782572a5dbbd1634bf428a18c532"
+  "source_hash": "a21f7cdb93affceacdcfc76b9176bb1ac5445c703575f6eff43545c85417af4b"
 }
