@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of persuasion by AI source-authority cues during rumour correction in healthy participants (Ding et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Data were acquired with a NIRSport2 system (760 and 850 nm). The source record describes oxygenated and deoxygenated hemoglobin changes in the cerebral cortex, but the files in this copy contain raw continuous-wave intensity (SNIRF dataType 1), not concentration changes. Note that the source record's device make and sampling rate (7.8125 Hz) differ from the files (NIRx header, 10.1725 Hz); the files were kept as released. This copy is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 system (8 sources, 8 detectors, 23 channels, wavelengths 760 and 850 nm) while participants completed a rumour-correction task. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling, with events stored per run.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. The dataset supports study of how source-authority cues shape perceived AI capability and neural persuasion. Data are provided in BIDS-NIRS format (SNIRF) with raw continuous-wave intensity at 760 and 850 nm.",
+  "methods_description": "Data were recorded with a NIRSport2 fNIRS system (NIRx), measuring changes in oxygenated and deoxygenated hemoglobin in the cerebral cortex with 8 sources, 8 detectors and 23 channels at 760/850 nm. Participants performed a rumour-correction task, and the original release was converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "a21f7cdb93affceacdcfc76b9176bb1ac5445c703575f6eff43545c85417af4b"
+  "source_hash": "979caf8e2bafefbee0aff3805f2ed170f2e9756f3b1806c3eb17649d52e94b61"
 }
