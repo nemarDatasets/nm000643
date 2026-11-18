@@ -25,5 +25,6 @@
       "URL": "https://www.scidb.cn/detail?dataSetId=5c4581369d2a48a4a3e061c8e622ffc4"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1080/00140139.2026.2734930)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1080/00140139.2026.2734930).",
+  "Version": "1.0.8"
 }
