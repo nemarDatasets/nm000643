@@ -1,3 +1,6 @@
+1.0.10 2026-11-25
+  - Added verified EthicsApprovals (Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University, No. AHPU-SEM-2023-002) from primary paper Ding et al. (2026, Ergonomics, doi:10.1080/00140139.2026.2734930) to dataset_description.json and README Ethics section.
+
 1.0.9
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 

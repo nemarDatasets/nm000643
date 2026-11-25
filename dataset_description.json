@@ -26,5 +26,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1080/00140139.2026.2734930).",
-  "Version": "1.0.9"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University (No. AHPU-SEM-2023-002); written informed consent; Declaration of Helsinki. Quoted from Ding, Deng, Zhang, Lyu, Duffy, & Zhang (2026), Ergonomics, doi:10.1080/00140139.2026.2734930, Section 3.1 & Ethical approval: \"Written informed consent was obtained from all participants prior to participation. The study received prior approval from the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University (No. AHPU-SEM-2023-002). ... This study was conducted in full compliance with the institutional research guidelines and the ethical principles outlined in the Declaration of Helsinki.\""
+  ]
 }
