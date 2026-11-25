@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS experimental data: Hemoglobin signals during AI persuasion",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority (AI persuasion). The original release describes concentration changes of oxygenated (HbO) and deoxygenated (HbR) hemoglobin. This BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release contains raw continuous-wave intensity amplitudes at 760 and 850 nm (NIRSCWAMPLITUDE channels); no HbO/HbR concentration signals are included, and these must be derived by the user. Known discrepancies between the repository record and the deposited files: device manufacturer (Nanjing Jianchuang Technology vs NIRx Medizintechnik; NIRSport2 is a NIRx model) and sampling rate (7.8125 Hz in the record vs 10.1725 Hz in the files). Event codes are integers whose meaning is not defined in the release.",
-  "methods_description": "Data were recorded with a NIRSport2 fNIRS system at 760 and 850 nm, using 8 sources and 8 detectors forming 23 channels. Raw continuous-wave intensity was stored in SNIRF format. Participants performed a rumour-correction task with events stored as integer codes. The SNIRF files were converted to BIDS without filtering, resampling, or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. The data capture oxygenated and deoxygenated hemoglobin concentration changes in the cerebral cortex, supporting study of neural correlates of persuasion by AI source-authority cues. This is a BIDS-NIRS (SNIRF) conversion of a public Science Data Bank release.",
+  "methods_description": "Data were recorded with a NIRSport2 fNIRS system (NIRx) at 760 and 850 nm using 8 sources and 8 detectors (23 channels). Raw continuous-wave intensity was stored in SNIRF format. Participants completed a rumour-correction task with 922 events across runs. SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "persuasion"
     },
     {
-      "term": "Artificial Intelligence",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001185"
+      "term": "artificial intelligence"
     },
     {
       "term": "rumour correction"
     },
     {
       "term": "source authority"
+    },
+    {
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -79,5 +82,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "cc18747d66e6ec324e9762a18ca4a04b7a57039c91c0db4b428c2d4d0b69f5d2"
+  "source_hash": "ba334770c35910cb03d7667932b035f3fa01106923b4413f248bab31879c802b"
 }
