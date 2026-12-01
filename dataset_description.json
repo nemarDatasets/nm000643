@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS experimental data: Hemoglobin signals during AI persuasion",
+  "Name": "fNIRS experimental data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -21,12 +21,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.57760/sciencedb.42071",
+      "DOI": "10.57760/sciencedb.42071",
       "URL": "https://www.scidb.cn/detail?dataSetId=5c4581369d2a48a4a3e061c8e622ffc4"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1080/00140139.2026.2734930).",
-  "Version": "1.0.10",
+  "Version": "1.0.11",
   "EthicsApprovals": [
     "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University (No. AHPU-SEM-2023-002); written informed consent; Declaration of Helsinki. Quoted from Ding, Deng, Zhang, Lyu, Duffy, & Zhang (2026), Ergonomics, doi:10.1080/00140139.2026.2734930, Section 3.1 & Ethical approval: \"Written informed consent was obtained from all participants prior to participation. The study received prior approval from the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University (No. AHPU-SEM-2023-002). ... This study was conducted in full compliance with the institutional research guidelines and the ethical principles outlined in the Declaration of Helsinki.\""
   ]

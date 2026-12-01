@@ -1,3 +1,12 @@
+1.0.11 2026-12-01
+  - Enrichment: Name 'fNIRS experimental data: Hemoglobin signals during AI persuasion' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 3 doc/image files.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10 2026-11-25
   - Added verified EthicsApprovals (Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University, No. AHPU-SEM-2023-002) from primary paper Ding et al. (2026, Ergonomics, doi:10.1080/00140139.2026.2734930) to dataset_description.json and README Ethics section.
 
