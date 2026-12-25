@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS experimental data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants who evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. Data were acquired with a NIRSport2 system (760 and 850 nm) and record oxygenated and deoxygenated hemoglobin changes in the cerebral cortex. This is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release, linked to a paper on source-authority cues, perceived AI capability and neural persuasion.",
-  "methods_description": "Recordings were acquired with a NIRSport2 continuous-wave fNIRS system (8 sources, 8 detectors, 23 channels, 760/850 nm) while participants performed a rumour-correction task. Raw CW intensity SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling; 922 task events are included.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants, acquired with a NIRSport2 system at 760 and 850 nm. Participants evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. It is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release and supports study of source-authority cues, perceived AI capability, and neural persuasion.",
+  "methods_description": "Recordings were collected with a NIRSport2 continuous-wave fNIRS system (8 sources, 8 detectors, 23 channels, wavelengths 760 and 850 nm) during a rumour-correction task. The SNIRF files were converted to BIDS 1.10 without filtering, resampling, or rescaling of the signals.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "rumour correction"
@@ -23,10 +25,10 @@
       "term": "source authority"
     },
     {
-      "term": "human-robot interaction"
+      "term": "persuasion"
     },
     {
-      "term": "persuasion"
+      "term": "human-robot interaction"
     }
   ],
   "related_identifiers": [
@@ -57,24 +59,17 @@
     "nirs"
   ],
   "sizes": [
-    "389 MB (796 files)"
+    "428 MB (868 files)"
   ],
   "formats": [
-    ".hdr",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "26927756a0408f985f960b5eb18b7cedda620ba9abc8c0bb39b39cb2ad30d618"
+  "source_hash": "72d3241d9ed1c36adf653bc1b537843fd412db72eb3b5ab9a02ea6d23813ed93"
 }
