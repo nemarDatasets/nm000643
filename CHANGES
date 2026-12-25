@@ -1,4 +1,5 @@
 1.0.11 2026-12-01
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'fNIRS experimental data: Hemoglobin signals during AI persuasion' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.

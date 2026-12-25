@@ -1,6 +1,0 @@
-Repository record: fNIRS experimental data; fNIRS实验数据
-DOI: https://doi.org/10.57760/sciencedb.42071
-Journal / year: n/a 2026
-File: 10.57760_sciencedb.42071.txt: plain text of the copy at https://api.datacite.org/dois/10.57760%2Fsciencedb.42071 (V1); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY-SA (https://creativecommons.org/licenses/by-sa/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000643.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:41:30Z.
-Please cite the repository record; the licence terms above apply to these files.
