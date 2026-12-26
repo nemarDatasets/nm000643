@@ -1,4 +1,4 @@
-# fNIRS experimental data
+# fNIRS experimental data (Deng et al., 2026)
 
 This BIDS-NIRS conversion contains raw continuous-wave light intensities from 72 recordings of a food-safety rumour correction task. Each recording corresponds to one participant folder in the ScienceDB release.
 
@@ -19,7 +19,7 @@ The current tree omits the separate collection of 865 original files, including 
 
 The label `rumourcorrection` denotes judgements before and after a robot delivered corrections attributed to social media users, local news outlets or national regulators. The 922 events retain the source trigger codes 9, 10, 11, 12, 13, 17 and 34. The source provides no condition key. The uniform 10-second durations come from the export and should not be interpreted as measured response times.
 
-Each recording contains 46 amplitude channels from 23 source–detector pairs at 760 and 850 nm, with eight sources and eight detectors. The SNIRF headers identify NIRx Medizintechnik GmbH and the time vectors give 10.1725 Hz. The ScienceDB description lists NIRSport2, Nanjing Jianchuang Technology Co., Ltd. and 7.8125 Hz. The sidecars use the header manufacturer and measured rate. The conversion did not resample the signals or apply the haemoglobin processing described in the record.
+Each recording contains 46 amplitude channels from 23 source–detector pairs at 760 and 850 nm, with eight sources and eight detectors. The SNIRF headers identify NIRx Medizintechnik GmbH and the time vectors give 10.1725 Hz (10.17 Hz rounded). The ScienceDB description lists NIRSport2, Nanjing Jianchuang Technology Co., Ltd. and 7.8125 Hz. The sidecars use the header manufacturer and measured rate. The conversion did not resample the signals or apply the haemoglobin processing described in the record.
 
 ## Ethics
 
@@ -29,4 +29,4 @@ Ding et al. (2026), participant methods and ethical approval statement, as quote
 
 ## Code and derivatives
 
-The `code/` directory contains historical conversion, processing and quality-control scripts. Reproduction requires the original data and additional census inputs outside this tree. The montage derivative provides estimated optode and channel positions. NeuralReport quality checks are in `derivatives/neuralreport/`.
+The `code/` directory contains historical conversion, processing and quality-control scripts. Reproduction requires the original data and additional census inputs outside this tree. The acquisition comparison in `code/qc/source_comparison.md` summarizes the differences between the record and the files. The montage derivative provides estimated optode and channel positions. NeuralReport quality checks are in `derivatives/neuralreport/`.

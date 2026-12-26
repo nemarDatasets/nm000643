@@ -1,0 +1,40 @@
+{
+  "source": {
+    "DOI": "10.57760/sciencedb.42071",
+    "URL": "https://www.scidb.cn/detail?dataSetId=5c4581369d2a48a4a3e061c8e622ffc4",
+    "Version": "V1"
+  },
+  "scope": "Historical comparison before the NIRSport2 model was added to sidecars.",
+  "fields": [
+    {
+      "fact": "device.make",
+      "file_value": "NIRx Medizintechnik GmbH",
+      "record_value": "Nanjing Jianchuang Technology Co., Ltd.",
+      "record_quote": "This dataset was collected using NIRSport2 near-infrared spectroscopy brain functional imaging equipment (Nanjing Jianchuang Technology Co., Ltd., China)"
+    },
+    {
+      "fact": "device.model",
+      "file_value": null,
+      "record_value": "NIRSport2",
+      "record_quote": "This dataset was collected using NIRSport2 near-infrared spectroscopy brain functional imaging equipment (Nanjing Jianchuang Technology Co., Ltd., China)"
+    },
+    {
+      "fact": "device.wavelengths_nm",
+      "file_value": [
+        760,
+        850
+      ],
+      "record_value": [
+        760,
+        850
+      ],
+      "record_quote": "The device is based on a dual wavelength detection system of 760nm and 850nm, with a sampling frequency of 7.8125Hz"
+    },
+    {
+      "fact": "device.sampling_rate_hz",
+      "file_value": 10.1725,
+      "record_value": 7.8125,
+      "record_quote": "The device is based on a dual wavelength detection system of 760nm and 850nm, with a sampling frequency of 7.8125Hz"
+    }
+  ]
+}
