@@ -1,4 +1,10 @@
-1.0.11 2026-12-01
+1.0.12	2026-12-26
+  - Removed acquisition dates and clock times from 72 SNIRF headers, preserving relative timing and samples.
+  - Documented omitted originals, participant counts, sampling and event codes for ScienceDB V1 (10.57760/sciencedb.42071).
+  - Clarified the ethics quotation, replaced local paths and contact details in code, and refreshed the CC-BY-SA-4.0 license text.
+  - Added NeuralReport quality checks.
+
+1.0.11	2026-12-01
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'fNIRS experimental data: Hemoglobin signals during AI persuasion' -> author title.
   - Enrichment: SourceDatasets DOI bare.
@@ -8,7 +14,7 @@
   - Enrichment: removed 3 doc/image files.
   - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
-1.0.10 2026-11-25
+1.0.10	2026-11-25
   - Added verified EthicsApprovals (Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University, No. AHPU-SEM-2023-002) from primary paper Ding et al. (2026, Ergonomics, doi:10.1080/00140139.2026.2734930) to dataset_description.json and README Ethics section.
 
 1.0.9

@@ -1,9 +1,9 @@
 # Review packet: doi_10_57760_sciencedb_42071
 
 - cid: doi:10.57760/sciencedb.42071 | family: snirf | census format: nirs; nirx; snirf | device: NIRx | licence: CC-BY-SA-4.0 | census hours 5.3 | census participants 72
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_57760_sciencedb_42071/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/8f018278cb/scripts/fnirs_bids (commit 8f018278cb)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/8f018278cb/scripts/fnirs_bids/configs/doi_10_57760_sciencedb_42071.json
+- BIDS tree: ./fnirs-bids-20261104/work/doi_10_57760_sciencedb_42071/bids
+- converter snapshot: ./fnirs-bids-20261104/code/8f018278cb/scripts/fnirs_bids (commit 8f018278cb)
+- dataset config: ./fnirs-bids-20261104/code/8f018278cb/scripts/fnirs_bids/configs/doi_10_57760_sciencedb_42071.json
 
 ## Gate report
 ```json

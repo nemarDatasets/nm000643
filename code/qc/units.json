@@ -1,7 +1,7 @@
 {
  "id": "doi_10_57760_sciencedb_42071",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_57760_sciencedb_42071/bids",
+ "tree": "./fnirs-bids-20261104/work/doi_10_57760_sciencedb_42071/bids",
  "n_recordings": 72,
  "n_read": 72,
  "read_errors": [],
