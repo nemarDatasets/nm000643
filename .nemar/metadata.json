@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS experimental data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 72 healthy participants, acquired with a NIRSport2 system at 760 and 850 nm. Participants evaluated food-safety rumours before and after corrections delivered by a robot attributed to sources of differing authority. It is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release and supports study of source-authority cues, perceived AI capability, and neural persuasion.",
-  "methods_description": "Recordings were collected with a NIRSport2 continuous-wave fNIRS system (8 sources, 8 detectors, 23 channels, wavelengths 760 and 850 nm) during a rumour-correction task. The SNIRF files were converted to BIDS 1.10 without filtering, resampling, or rescaling of the signals.",
+  "description": "Raw continuous-wave fNIRS recordings from 72 participants, in three groups of 24, performing a food-safety rumour correction task. Participants judged claims before and after a robot delivered corrections attributed to social media users, local news outlets or national regulators. The data are a BIDS-NIRS conversion of a ScienceDB release, with 46 channels from 23 source-detector pairs at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 8 sources and 8 detectors forming 23 source-detector pairs at 760 and 850 nm, giving 46 amplitude channels. The sampling rate measured from the SNIRF time vectors was 10.1725 Hz. Participants made judgements before and after a robot delivered corrections attributed to different sources, and 922 trigger events were retained. Acquisition dates and clock times were removed from the SNIRF metadata.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
     {
       "identifier": "10.1080/00140139.2026.2734930",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000643",
@@ -59,9 +59,10 @@
     "nirs"
   ],
   "sizes": [
-    "428 MB (868 files)"
+    "77.71 MB (145 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -71,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "72d3241d9ed1c36adf653bc1b537843fd412db72eb3b5ab9a02ea6d23813ed93"
+  "source_hash": "19de0485a50857707d533450d6ef0dcb04465a78ae87e017d523aac58f019c5e"
 }
