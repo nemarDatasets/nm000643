@@ -30,3 +30,7 @@ Ding et al. (2026), participant methods and ethical approval statement, as quote
 ## Code and derivatives
 
 The `code/` directory contains historical conversion, processing and quality-control scripts. Reproduction requires the original data and additional census inputs outside this tree. The acquisition comparison in `code/qc/source_comparison.md` summarizes the differences between the record and the files. The montage derivative provides estimated optode and channel positions. NeuralReport quality checks are in `derivatives/neuralreport/`.
+
+## Channel QC
+
+Eight low-signal channel records (`S3_D4 760` and `S3_D4 850` in `sub-h6`, `sub-l3`, `sub-l15`, and `sub-l18`) are marked `status="bad"` in their respective `*_channels.tsv` files with `status_description` noting low signal.
