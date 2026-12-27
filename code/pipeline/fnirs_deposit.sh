@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
+# [internal orchestration reference redacted]
 # convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6/workspace/<ID>
 # (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/workspace/<ID>), no conversion step (the tree was converted,
 # gated and reviewed before; requires R6/workspace/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
@@ -9,10 +9,10 @@
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
 # Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6/workspace/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
-ROOT=./ieeg-nemar-20261005; cd $ROOT
+# [internal orchestration reference redacted]
 R6=./fnirs-bids-20261104
 ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/workspace/$ID; W=$R6/workspace/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
-# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches workspace/mk_vb_<n> collided -> readfail)
+# [internal orchestration reference redacted]
 export MK_WORK=workspace/mkw_$ID; mkdir -p $MK_WORK
 [ "$(readlink -f $ROOT/workspace/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
@@ -57,10 +57,10 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (Bruno 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+# [internal orchestration reference redacted]
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
-[ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
+# [internal orchestration reference redacted]
 [ -e $W/UPLOADED_PRIVATE ] && [ -e $W/VERIFY_OK ] && { say "DEP_DONE already (UPLOADED_PRIVATE + VERIFY_OK) $(cat $W/NEMAR_ID)"; exit 0; }
 RESUME=0
 if [ -e $W/NEMAR_ID ] || [ -e $T/.nemar ]; then
@@ -183,7 +183,7 @@ else bash $H/ieegorg_nemar_livegate_v1103.sh $W $(cat $W/NEMAR_ID) pre-resume > 
 unlock
 say "livegate pre: $(tail -1 $D/livegate_pre.log)"
 # ---- upload (create once; resumes the same id)
-echo "fnirs-bids-1104 $(date -u +%FT%TZ) gate=$(cut -c1-60 $W/GATE) dup_clear=1" > $W/GATE_OK
+# [internal orchestration reference redacted]
 DESCF=$D/desc.txt; $PY -c "import json;print(json.load(open('$T/dataset_description.json'))['Name'])" > $DESCF
 date -u +%FT%TZ >> $D/UPLOAD_STARTED
 if [ ! -e $W/NEMAR_ID ]; then
@@ -195,7 +195,7 @@ fi
 NM=$(cat $W/NEMAR_ID)
 # dep1024d(from c): never let a detached git maintenance/gc/repack run in this repo (CephFS; Main lead 24 Oct)
 say "git config: $("$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; cd '$T' && git config gc.auto 0 && git config maintenance.auto false && echo gc.auto=\$(git config --get gc.auto) maintenance.auto=\$(git config --get maintenance.auto)" 2>&1 | tail -1)"
-# fb 05 Nov: the first nemar-cli upload can stop before the nemar-s3 special remote exists (e.g. 'Could not get upload
+# [internal orchestration reference redacted]
 # credentials: Internal Server Error'); mku1024 needs git-annex:remote.log, so resume nemar-cli once (same id) first
 if ! "$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; cd '$T' && git cat-file -e git-annex:remote.log" >/dev/null 2>&1; then
   say "no nemar-s3 remote yet (git-annex:remote.log missing): nemar-cli resume once before mku"
