@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "fNIRS experimental data (Deng et al., 2026)",
-  "description": "Raw continuous-wave fNIRS recordings from 72 participants, organized in three groups of 24, performing a food-safety rumour correction task. Participants made judgements before and after a robot delivered corrections attributed to social media users, local news outlets or national regulators. The data are converted to BIDS-NIRS and include 46 channels from 23 source–detector pairs at 760 and 850 nm, with stimulus events, an estimated montage derivative and quality-control reports.",
-  "methods_description": "Recordings used NIRx hardware (per SNIRF headers) with eight sources and eight detectors, giving 23 source–detector pairs at 760 and 850 nm and a measured sampling rate of about 10.17 Hz. Participants gave written informed consent, and the study was approved by the Anhui Polytechnic University ethics committee. The conversion did not resample the signals or apply haemoglobin processing. Acquisition dates and times were removed from the SNIRF metadata.",
+  "pipeline_stage": "enriched",
+  "title": "fNIRS experimental data (Deng et al., 2026): food-safety rumour correction task, 72 participants",
+  "description": "Raw continuous-wave fNIRS recordings from 72 participants, in three groups of 24, performing a food-safety rumour correction task. Participants judged claims before and after a robot delivered corrections attributed to social media users, local news outlets or national regulators. The data are a BIDS-NIRS conversion of a Science Data Bank release (Deng, 2026), with 46 channels (23 source-detector pairs at 760 and 850 nm), event markers, probe geometry and channel quality annotations. The associated article (Ding et al., 2026) reports 70 adults, whereas this release retains all 72 source recordings. The source record describes an NIRSport2 device at 7.8125 Hz, but the SNIRF headers identify NIRx Medizintechnik GmbH and the time vectors give a measured rate of about 10.17 Hz; the sidecars use the header values.",
+  "methods_description": "Data were recorded with an NIRx-type continuous-wave fNIRS system with eight sources and eight detectors, giving 23 source-detector pairs at 760 and 850 nm, at a measured sampling rate of about 10.17 Hz. Participants made judgements before and after a robot delivered corrections attributed to different sources, and 922 trigger events were retained. The BIDS conversion did not resample the signals, and acquisition dates and times were removed from the SNIRF metadata.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,24 +14,25 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "rumour correction"
     },
     {
-      "term": "persuasion"
+      "term": "food safety"
     },
     {
-      "term": "source authority"
+      "term": "persuasion"
     },
     {
       "term": "human-robot interaction"
     },
     {
-      "term": "AI capability perception"
+      "term": "source authority"
+    },
+    {
+      "term": "misinformation"
     }
   ],
   "related_identifiers": [
@@ -62,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "117 MB (217 files)"
+    "38.82 MB (73 files)"
   ],
   "formats": [
     ".html",
@@ -75,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b2b0d5079f0b92c36ab1b5b3e550f88c9efd8409989b08d9854da3b3f6a2bc09"
+  "source_hash": "d1c50b5bb4737814af7473abe625d9d330ca7d4e21ae056d9918b00a9421b386"
 }
