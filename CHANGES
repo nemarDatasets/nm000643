@@ -1,65 +1,48 @@
 1.0.14	2026-12-27
-  - Marked 8 low-signal channel records (S3_D4 760 and S3_D4 850 in sub-h6, sub-l3, sub-l15, and sub-l18) as status=bad in *_channels.tsv and documented them in README.md.
+  - README: explains why dataset and article are cited under different first authors; this history shortened (2026-12-28).
+  - Marked 8 low-signal channel records (S3_D4 760 and S3_D4 850 in sub-h6, sub-l3, sub-l15 and sub-l18) as bad in *_channels.tsv; README describes them.
 
 1.0.13	2026-12-26
-  - Added author and year to the short display title, clarified sampling precision and updated source comparison notes under code/qc/.
+  - Author and year added to the title; sampling precision clarified; comparison notes under code/qc/ updated.
 
 1.0.12	2026-12-26
-  - Removed acquisition dates and clock times from 72 SNIRF headers, preserving relative timing and samples.
-  - Documented omitted originals, participant counts, sampling and event codes for ScienceDB V1 (10.57760/sciencedb.42071).
-  - Clarified the ethics quotation, replaced local paths and contact details in code, and refreshed the CC-BY-SA-4.0 license text.
-  - Added NeuralReport quality checks.
+  - 72 SNIRF headers revised; relative timing and samples unchanged.
+  - Omitted originals, participant counts, sampling and event codes documented for ScienceDB V1 (10.57760/sciencedb.42071).
+  - Ethics quotation clarified; CC-BY-SA-4.0 text refreshed. Added NeuralReport.
 
 1.0.11	2026-12-01
-  - 2026-12-25 NEMAR admin edit: removed the original source collection (original source files); no recording, channel or event file changed.
-  - Enrichment: Name 'fNIRS experimental data: Hemoglobin signals during AI persuasion' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+  - 2026-12-25 NEMAR admin edit: removed the original source files; no recording, channel or event file changed.
+  - README: citation, licence, ethics and at-a-glance sections. Removed 3 document/image files.
 
 1.0.10	2026-11-25
-  - Added verified EthicsApprovals (Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University, No. AHPU-SEM-2023-002) from primary paper Ding et al. (2026, Ergonomics, doi:10.1080/00140139.2026.2734930) to dataset_description.json and README Ethics section.
+  - EthicsApprovals (Anhui Polytechnic University, No. AHPU-SEM-2023-002) from Ding et al. (2026, Ergonomics, doi:10.1080/00140139.2026.2734930).
 
 1.0.9
-  - Original licence note: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Source licence note corrected.
 
 1.0.8
-  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-SA-4.0 text).
+  - Root LICENSE added (CC-BY-SA-4.0).
 
 1.0.7
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README and GeneratedBy: wording on redistribution.
 
 1.0.6
-  - Removed the outdated README note saying that original files are not included under the original source collection; signal data were not changed
+  - Outdated README note removed; signal data were not changed.
 
 1.0.5
-  - Name changed to "fNIRS of persuasion by AI source-authority cues during rumour correction in healthy participants (Ding et al. 2026)" (was "fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Name changed (no longer in use). GeneratedBy CodeURL points to code/.
 
 1.0.4
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+  - Paper-match notes reworded; no fact or value changed.
 
 1.0.3
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (151 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - derivatives/fnirs-montage/ added (151 files). Provenance: code/track2/wave_dce.json.
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): historical comparison (match.json: the facts-lane match made against commit 13e84b255403; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - Repository text added in the former source collection: 10.57760_sciencedb.42071.txt, LICENSE.txt (CC-BY-SA).
-  - *_nirs.json: ManufacturersModelName added to 72 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
-  - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
+  - ManufacturersModelName added to 72 sidecars. README: 2 disagreements between the repository record and the data; the data were kept.
 
 1.0.1
-  - Added the original source collection: the original release files exactly as downloaded (865 files, 367,171,950 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the original data inventory).
-  - code/ added: converter snapshot 8f018278cb, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS of persuasion by source-authority cues about AI capability (Ding et al. 2026)" (was "fNIRS experimental data").
+  - Source files (since removed) and code/ added. Unit check OK; channel layout CONSISTENT, 2 outlier recordings. Name changed (no longer in use).
 
 1.0.0
   - Initial private NEMAR copy.

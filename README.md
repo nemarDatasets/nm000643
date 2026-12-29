@@ -7,6 +7,8 @@ This BIDS-NIRS conversion contains raw continuous-wave light intensities from 72
 Ziyan Deng (2026). *fNIRS experimental data*. Science Data Bank, V1.
 [Dataset record](https://www.scidb.cn/detail?dataSetId=5c4581369d2a48a4a3e061c8e622ffc4) · [DOI 10.57760/sciencedb.42071](https://doi.org/10.57760/sciencedb.42071).
 
+The dataset record names Ziyan Deng as its only creator. The related article has Yi Ding as first author and Ziyan Deng as second, so the two are cited under different names.
+
 The data are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Please cite the dataset and Ding et al. (2026), [Wired to believe: source-authority cues shape perceived AI capability and neural persuasion](https://doi.org/10.1080/00140139.2026.2734930), *Ergonomics*.
 
 ## Scope and privacy
