@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS experimental data (Deng et al., 2026)",
-  "description": "Raw continuous-wave fNIRS recordings from 72 participants, split into three groups of 24, performing a food-safety rumour correction task. Participants judged rumours before and after a robot delivered corrections attributed to social media users, local news outlets, or national regulators. The dataset is a BIDS-NIRS conversion of a ScienceDB release and includes probe geometry, event triggers, and quality-control derivatives.",
-  "methods_description": "Each recording has 46 channels from 23 source-detector pairs (8 sources, 8 detectors) at 760 and 850 nm, sampled at about 10.17 Hz with NIRx hardware. The task contains 922 events with source trigger codes. Signals were not resampled and no haemoglobin processing was applied. Acquisition dates and clock times were removed from the SNIRF metadata.",
+  "description": "Raw continuous-wave fNIRS recordings from 72 participants, organized in three groups of 24, performing a food-safety rumour correction task. Participants made judgements before and after a robot delivered corrections attributed to social media users, local news outlets or national regulators. The data are converted to BIDS-NIRS and include 46 channels from 23 source–detector pairs at 760 and 850 nm, with stimulus events, an estimated montage derivative and quality-control reports.",
+  "methods_description": "Recordings used NIRx hardware (per SNIRF headers) with eight sources and eight detectors, giving 23 source–detector pairs at 760 and 850 nm and a measured sampling rate of about 10.17 Hz. Participants gave written informed consent, and the study was approved by the Anhui Polytechnic University ethics committee. The conversion did not resample the signals or apply haemoglobin processing. Acquisition dates and times were removed from the SNIRF metadata.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,13 @@
       "term": "persuasion"
     },
     {
+      "term": "source authority"
+    },
+    {
       "term": "human-robot interaction"
     },
     {
-      "term": "food safety"
+      "term": "AI capability perception"
     }
   ],
   "related_identifiers": [
@@ -40,7 +43,7 @@
     {
       "identifier": "10.1080/00140139.2026.2734930",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000643",
@@ -59,7 +62,7 @@
     "nirs"
   ],
   "sizes": [
-    "77.71 MB (145 files)"
+    "117 MB (217 files)"
   ],
   "formats": [
     ".html",
@@ -72,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cbffc51d837750823ff772e14981823dbfffc4f9d2acb82d4b308a4d1e292f0b"
+  "source_hash": "b2b0d5079f0b92c36ab1b5b3e550f88c9efd8409989b08d9854da3b3f6a2bc09"
 }
