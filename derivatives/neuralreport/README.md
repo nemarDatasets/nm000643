@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `fNIRS experimental data (Deng et al., 2026)`.
+Automated signal quality and feasibility summary for `fNIRS experimental data (Deng et al., 2026): food-safety rumour correction task, 72 participants`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

@@ -1,4 +1,4 @@
-# fNIRS experimental data (Deng et al., 2026)
+# fNIRS experimental data (Deng et al., 2026): food-safety rumour correction task, 72 participants
 
 This BIDS-NIRS conversion contains raw continuous-wave light intensities from 72 recordings of a food-safety rumour correction task. Each recording corresponds to one participant folder in the ScienceDB release.
 
@@ -15,7 +15,7 @@ The data are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/
 
 All 72 SNIRF recordings were converted, one per participant across three groups of 24. The article abstract reports 70 adults. This release retains all 72 source recordings without inferring which participants contributed to the reported analysis. The letters in the subject labels distinguish source groups. Their correspondence to the experimental conditions is undocumented.
 
-The current tree omits the separate collection of 865 original files, including 72 ZIP archives and the unmodified SNIRFs. Of those originals, 792 contained date strings. The 793 non-SNIRF files were excluded from conversion. The BIDS copies use participant labels in SubjectID and omit MeasurementDate and MeasurementTime. The intensity samples, relative time vectors, probe geometry and stimulus data match the source SNIRFs. The 72 recordings total 5.303 hours.
+The current tree omits the separate collection of 865 original files, including 72 ZIP archives and the unmodified SNIRFs. The 793 non-SNIRF files were excluded from conversion. The BIDS copies use participant labels in SubjectID and omit MeasurementDate and MeasurementTime. The intensity samples, relative time vectors, probe geometry and stimulus data match the source SNIRFs. The 72 recordings total 5.303 hours.
 
 ## Acquisition and task
 
@@ -36,3 +36,5 @@ The `code/` directory contains historical conversion, processing and quality-con
 ## Channel QC
 
 Eight low-signal channel records (`S3_D4 760` and `S3_D4 850` in `sub-h6`, `sub-l3`, `sub-l15`, and `sub-l18`) are marked `status="bad"` in their respective `*_channels.tsv` files with `status_description` noting low signal.
+
+Six more channels in five recordings are marked `bad`, because they receive almost no light and show no heartbeat in two tests: `S2_D2 760` in `sub-h6`, `S3_D4 760` in `sub-l13`, `sub-m11` and `sub-m13`, and `S3_D4` at both wavelengths in `sub-m4`. Seven others are as dark and stay `good`; check them before use. Six show a heartbeat: `S2_D2 850` in `sub-h6`, `S7_D7 760` in `sub-l6`, `S4_D4 760` in `sub-m2`, `S3_D4 760` in `sub-m8`, `S8_D8 760` in `sub-m15` and `S3_D5 760` in `sub-m19`. For `S3_D4 760` in `sub-h7` the two tests disagree.

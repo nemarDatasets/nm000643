@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-27T20:29:24+00:00",
   "dataset_id": "nm000643",
-  "dataset_title": "fNIRS experimental data (Deng et al., 2026)",
+  "dataset_title": "fNIRS experimental data (Deng et al., 2026): food-safety rumour correction task, 72 participants",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

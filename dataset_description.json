@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS experimental data (Deng et al., 2026)",
+  "Name": "fNIRS experimental data (Deng et al., 2026): food-safety rumour correction task, 72 participants",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -26,7 +26,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1080/00140139.2026.2734930).",
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Written informed consent was obtained from all participants prior to participation. The study received prior approval from the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University (No. AHPU-SEM-2023-002)."
   ]
