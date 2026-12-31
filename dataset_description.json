@@ -29,5 +29,6 @@
   "Version": "1.0.15",
   "EthicsApprovals": [
     "Written informed consent was obtained from all participants prior to participation. The study received prior approval from the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology, Anhui Polytechnic University (No. AHPU-SEM-2023-002)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000643"
 }
