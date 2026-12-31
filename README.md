@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000643-blue)](https://doi.org/10.82901/nemar.nm000643)
+
 # fNIRS experimental data (Deng et al., 2026): food-safety rumour correction task, 72 participants
 
 This BIDS-NIRS conversion contains raw continuous-wave light intensities from 72 recordings of a food-safety rumour correction task. Each recording corresponds to one participant folder in the ScienceDB release.
